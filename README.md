@@ -5,29 +5,23 @@
 
 <div align="center">
 
-<a href="#">
-  <img height="150" align="center" src="https://github-readme-stats.vercel.app/api?username=HarshalSonawane30&show_icons=true&theme=radical&hide=contribs,issues&rank_icon=github&include_all_commits=true&card_width=150" />
-</a>
-<a href="#">
-  <img height="150" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshalSonawane30&hide=html,scss,css&langs_count=8&layout=compact&theme=radical&card_width=529" />
-</a>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=HarshalSonawane30&show_icons=true&theme=radical&hide=contribs&rank_icon=github&cache_seconds=86400" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshalSonawane30&hide=html,scss,css&langs_count=8&layout=compact&theme=radical&cache_seconds=86400" alt="Top Languages" />
 
-<p align="left">
-  <img
-    height="151.7"
-    align="top"
-    src="https://streak-stats.demolab.com/?user=HarshalSonawane30&theme=radical"
-  />
-  <img
-    height="152.3"
-    align="top"
-    src="https://github-readme-stats.vercel.app/api?username=HarshalSonawane30&show_icons=true&theme=radical&hide_border=true&hide=contribs,stars,prs"
-  />
-</p>
+<br>
 
-<a href="#"><img src="https://raw.githubusercontent.com/HarshalSonawane30/HarshalSonawane30/output/contributions.svg" alt="Contribution snake"></a>
+<img height="170" src="https://streak-stats.demolab.com/?user=HarshalSonawane30&theme=radical" alt="GitHub Streak" />
+
+<br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarshalSonawane30/HarshalSonawane30/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HarshalSonawane30/HarshalSonawane30/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/HarshalSonawane30/HarshalSonawane30/output/github-snake.svg" />
+</picture>
 
 </div>
+
 ---
 
 ### Java Full Stack Developer | Backend & REST API Developer | Computer Engineering Graduate
