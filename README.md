@@ -16,7 +16,33 @@
 <a href="https://www.hackerrank.com/profile/harshalsonawan11"><img src="https://img.shields.io/badge/HACKERRANK-0f2027?style=for-the-badge&logo=hackerrank&logoColor=00EA64" alt="HackerRank"/></a>
 
 </div>
+## 📊 GitHub Stats
 
+<div align="center">
+
+<a href="#">
+  <img height="150" align="center" src="https://github-readme-stats.vercel.app/api?username=HarshalSonawane30&show_icons=true&theme=radical&hide=contribs,issues&rank_icon=github&include_all_commits=true&card_width=150" />
+</a>
+<a href="#">
+  <img height="150" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshalSonawane30&hide=html,scss,css&langs_count=8&layout=compact&theme=radical&card_width=529" />
+</a>
+
+<p align="left">
+  <img
+    height="151.7"
+    align="top"
+    src="https://streak-stats.demolab.com/?user=HarshalSonawane30&theme=radical"
+  />
+  <img
+    height="152.3"
+    align="top"
+    src="https://github-readme-stats.vercel.app/api?username=HarshalSonawane30&show_icons=true&theme=radical&hide_border=true&hide=contribs,stars,prs"
+  />
+</p>
+
+<a href="#"><img src="https://raw.githubusercontent.com/HarshalSonawane30/HarshalSonawane30/output/contributions.svg" alt="Contribution snake"></a>
+
+</div>
 ---
 
 ## 👨‍💻 About Me
@@ -83,33 +109,7 @@ Java Full Stack Developer with hands-on experience building scalable web applica
 
 ---
 
-## 📊 GitHub Stats
 
-<div align="center">
-
-<a href="#">
-  <img height="150" align="center" src="https://github-readme-stats.vercel.app/api?username=HarshalSonawane30&show_icons=true&theme=radical&hide=contribs,issues&rank_icon=github&include_all_commits=true&card_width=150" />
-</a>
-<a href="#">
-  <img height="150" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshalSonawane30&hide=html,scss,css&langs_count=8&layout=compact&theme=radical&card_width=529" />
-</a>
-
-<p align="left">
-  <img
-    height="151.7"
-    align="top"
-    src="https://streak-stats.demolab.com/?user=HarshalSonawane30&theme=radical"
-  />
-  <img
-    height="152.3"
-    align="top"
-    src="https://github-readme-stats.vercel.app/api?username=HarshalSonawane30&show_icons=true&theme=radical&hide_border=true&hide=contribs,stars,prs"
-  />
-</p>
-
-<a href="#"><img src="https://raw.githubusercontent.com/HarshalSonawane30/HarshalSonawane30/output/contributions.svg" alt="Contribution snake"></a>
-
-</div>
 
 ---
 
