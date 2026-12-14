@@ -1,21 +1,6 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Harshal%20Sonawane&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" alt="Harshal Sonawane"/>
-
-### Java Full Stack Developer | Backend & REST API Developer | Computer Engineering Graduate
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Java+Full+Stack+Developer;Java+%26+Spring+Boot+Developer;Backend+%26+REST+API+Developer;Building+Secure+%26+Scalable+Applications;Open+to+Work" alt="Typing SVG"/>
-
-<br>
-
-<a href="https://harshalsonawane.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-0f2027?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio"/></a>
-<a href="mailto:harshalsonawane2025@gmail.com"><img src="https://img.shields.io/badge/EMAIL-2c5364?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://www.linkedin.com/in/harshal-sonawane-32997025b/"><img src="https://img.shields.io/badge/LINKEDIN-0f2027?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/></a>
-<a href="https://github.com/HarshalSonawane30"><img src="https://img.shields.io/badge/GITHUB-0f2027?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub"/></a>
-<a href="https://leetcode.com/u/harshalsonawane2025/"><img src="https://img.shields.io/badge/LEETCODE-2c5364?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
-<a href="https://www.hackerrank.com/profile/harshalsonawan11"><img src="https://img.shields.io/badge/HACKERRANK-0f2027?style=for-the-badge&logo=hackerrank&logoColor=00EA64" alt="HackerRank"/></a>
-
-</div>
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -44,6 +29,22 @@
 
 </div>
 ---
+
+### Java Full Stack Developer | Backend & REST API Developer | Computer Engineering Graduate
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Java+Full+Stack+Developer;Java+%26+Spring+Boot+Developer;Backend+%26+REST+API+Developer;Building+Secure+%26+Scalable+Applications;Open+to+Work" alt="Typing SVG"/>
+
+<br>
+
+<a href="https://harshalsonawane.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-0f2027?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio"/></a>
+<a href="mailto:harshalsonawane2025@gmail.com"><img src="https://img.shields.io/badge/EMAIL-2c5364?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/harshal-sonawane-32997025b/"><img src="https://img.shields.io/badge/LINKEDIN-0f2027?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/></a>
+<a href="https://github.com/HarshalSonawane30"><img src="https://img.shields.io/badge/GITHUB-0f2027?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub"/></a>
+<a href="https://leetcode.com/u/harshalsonawane2025/"><img src="https://img.shields.io/badge/LEETCODE-2c5364?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
+<a href="https://www.hackerrank.com/profile/harshalsonawan11"><img src="https://img.shields.io/badge/HACKERRANK-0f2027?style=for-the-badge&logo=hackerrank&logoColor=00EA64" alt="HackerRank"/></a>
+
+</div>
+
 
 ## 👨‍💻 About Me
 
